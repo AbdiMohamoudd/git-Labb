@@ -1,0 +1,62 @@
+[
+  {
+    "kommando": "git reflog",
+    "beskrivning": "Visar historiken över var HEAD och branches har flyttat sig, även efter resets."
+  },
+  {
+    "kommando": "git gc",
+    "beskrivning": "Kör städning på ditt repository för att optimera det."
+  },
+  {
+    "kommando": "git ls-files",
+    "beskrivning": "Listar alla filer som för närvarande spåras av Git."
+  },
+  {
+    "kommando": "git ls-remote",
+    "beskrivning": "Visar referenser i ett fjärr-repository (som branches och taggar)."
+  },
+  {
+    "kommando": "git remote add origin <url>",
+    "beskrivning": "Lägger till en ny fjärr-repository länk kallad origin."
+  },
+  {
+    "kommando": "git remote rename <old> <new>",
+    "beskrivning": "Byter namn på en remote."
+  },
+  {
+    "kommando": "git config core.editor code --wait",
+    "beskrivning": "Ställer in VS Code som standard Git-editor."
+  },
+  {
+    "kommando": "git commit -a -m message",
+    "beskrivning": "Stagear och committar alla spårade ändringar i ett steg."
+  },
+  {
+    "kommando": "git diff <branch1>..<branch2>",
+    "beskrivning": "Visar skillnader mellan två branches."
+  },
+  {
+    "kommando": "git rebase <branch>",
+    "beskrivning": "Flyttar din nuvarande branch ovanpå en annan branch."
+  },
+  {
+    "kommando": "git stash",
+    "beskrivning": "Sparar undan dina nuvarande ändringar tillfälligt."
+  },
+  {
+    "kommando": "git stash pop",
+    "beskrivning": "Återställer de senast sparade ändringarna från stash."
+  },
+  {
+    "kommando": "git cherry-pick <commit>",
+    "beskrivning": "Applicerar en specifik commit från en annan branch."
+  },
+  {
+    "kommando": "git tag <namn>",
+    "beskrivning": "Skapar en tagg på den nuvarande commiten."
+  },
+  {
+    "kommando": "git show <commit>",
+    "beskrivning": "Visar information och ändringar för en specifik commit."
+  }
+]
