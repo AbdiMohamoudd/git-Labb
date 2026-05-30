@@ -1,0 +1,44 @@
+### git reflog
+Visar historiken över var HEAD och branches har flyttat sig, även efter resets.
+
+### git gc
+Kör städning på ditt repository för att optimera det.
+
+### git ls-files
+Listar alla filer som för närvarande spåras av Git.
+
+### git ls-remote
+Visar referenser i ett fjärr-repository (som branches och taggar).
+
+### git remote add origin <url>
+Lägger till en ny fjärr-repository länk kallad "origin".
+
+### git remote rename <old> <new>
+Byter namn på en remote, t.ex. ändra "origin" till något annat.
+
+### git config core.editor "code --wait"
+Ställer in VS Code som standard Git-editor.
+
+### git commit -a -m "message"
+Stagear och committar alla spårade ändringar i ett steg.
+
+### git diff <branch1>..<branch2>
+Visar skillnader mellan två branches.
+
+### git rebase <branch>
+Flyttar din nuvarande branch ovanpå en annan branch.
+
+### git stash
+Sparar undan dina nuvarande ändringar tillfälligt.
+
+### git stash pop
+Återställer de senast sparade ändringarna från stash.
+
+### git cherry-pick <commit>
+Applicerar en specifik commit från en annan branch.
+
+### git tag <namn>
+Skapar en tagg på den nuvarande commiten.
+
+### git show <commit>
+Visar information och ändringar för en specifik commit.
